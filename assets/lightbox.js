@@ -32,7 +32,7 @@
 
   function show(n){
     i=(n+list.length)%list.length;var im=list[i];
-    big.src=im.currentSrc||im.src;big.alt=im.alt||'';
+    big.src=im.getAttribute('data-full')||im.currentSrc||im.src;big.alt=im.alt||'';
     cap.textContent=im.alt||'';count.textContent=(i+1)+' / '+list.length;
     var multi=list.length>1;prev.style.display=next.style.display=multi?'':'none';
   }
