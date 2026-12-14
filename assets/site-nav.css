@@ -4,17 +4,20 @@
 .sn-brand{display:flex;align-items:center;gap:13px;color:#fff;text-decoration:none;font-family:'GFS Didot','Bodoni 72','Didot','Times New Roman',serif;font-size:1.15rem;line-height:1.1}
 .sn-brand img{width:58px;height:58px;object-fit:contain;flex:0 0 auto}
 .sn-brand small{display:block;font:700 .57rem Arial,Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fff;margin-top:3px}
-.sn-links{display:flex;gap:22px}
+.sn-links{display:flex;gap:22px;align-items:center}
 .sn-links a{color:#fff;text-decoration:none;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 0;border-bottom:2px solid transparent}
 .sn-links a:hover,.sn-links a[aria-current="page"]{border-bottom-color:#9C0000}
 .sn-links a:focus-visible,.sn-brand:focus-visible,.sn-toggle:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sn-links a.donate{white-space:nowrap;background:#9C0000;border:1px solid #9C0000;padding:8px 14px;margin:-6px 0;font-weight:800}
+.sn-links a.donate:hover,.sn-links a.donate:focus-visible{background:#fff;color:#9C0000;border-color:#fff}
 .sn-toggle{display:none;background:transparent;border:1px solid #555;color:#fff;width:44px;height:40px;font-size:1.35rem;line-height:1;cursor:pointer}
 @media(max-width:960px){
   .sn-toggle{display:block}
-  .sn-links{display:none;position:absolute;top:100%;left:0;right:0;background:#000;border-top:1px solid #333;border-bottom:3px solid #9C0000;padding:10px 30px 18px;flex-direction:column;gap:0}
+  .sn-links{display:none;position:absolute;top:100%;left:0;right:0;background:#000;border-top:1px solid #333;border-bottom:3px solid #9C0000;padding:10px 30px 18px;flex-direction:column;align-items:stretch;gap:0}
   .sn-links.open{display:flex}
   .sn-links a{padding:13px 0;font-size:.78rem;border-bottom:1px solid #222}
   .sn-links a:last-child{border-bottom:0}
+  .sn-links a.donate{margin:12px 0 0;padding:13px 0;text-align:center;border:1px solid #9C0000}
   .sn-links a[aria-current="page"]{color:#ff9d9d;border-bottom-color:#222}
 }
 @media(max-width:400px){.sn-in{padding:0 20px}.sn-brand{font-size:.86rem;gap:7px}.sn-brand img{width:44px;height:44px}.sn-brand small{font-size:.48rem}}
